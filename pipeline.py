@@ -23,7 +23,8 @@ sequence = "".join(
 sequence = "".join(
     base for base in sequence if base in "ATGC"
 )
-
+if not sequence:
+    raise ValueError("No valid DNA sequence found.")
 # ---------------- STEP 2: SEQUENCE ANALYSIS ----------------
 
 counts = Counter(sequence)
