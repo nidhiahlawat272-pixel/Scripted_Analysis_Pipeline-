@@ -1,0 +1,6 @@
+
+NUCLEOTIDE COUNT
+A = 24
+T = 23
+G = 24
+C = 23

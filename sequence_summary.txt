@@ -1,0 +1,4 @@
+
+SEQUENCE SUMMARY
+Sequence Length: 94 bp
+GC Percentage: 50.00%

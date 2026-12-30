@@ -1,0 +1,11 @@
+
+FINAL DNA ANALYSIS REPORT
+
+Sequence Length: 94 bp
+A = 24
+T = 23
+G = 24
+C = 23
+GC Content: 50.00%
+
+Analysis completed successfully.
